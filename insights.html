@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PrimeLogic Insights – Articles, Frameworks & Tutorials</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">∞</div>
+        <span>PrimeLogic</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="ai-suite.html">AI Suite</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <span class="nav-tagline">Performance · Design · AI</span>
+        <a href="contact.html" class="btn btn-primary">
+          Get a Proposal <span class="btn-icon">➜</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BLOG / INSIGHTS -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">PrimeLogic Insights</div>
+        <h1 class="section-title">Playbooks From Real Campaigns & Builds</h1>
+        <p class="section-subtitle">
+          No fluffy theory—just what we’re testing for clients and inside PrimeLogic, plus frameworks you can apply to your own business.
+        </p>
+      </div>
+
+      <div class="grid blog-grid">
+        <article class="blog-card">
+          <div class="blog-meta-row">
+            <span class="blog-tag">AI Marketing</span>
+            <span>October 8, 2025</span>
+          </div>
+          <h3 class="blog-title">How AI Can Reduce Cost Per Lead Without Hurting Brand Trust</h3>
+          <p>
+            A practical guide to using AI for lead qualification, follow-ups and personalization—while staying compliant and on-brand.
+          </p>
+          <a href="#" class="card-footer-link">Read article ➜</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-meta-row">
+            <span class="blog-tag">Web Strategy</span>
+            <span>October 1, 2025</span>
+          </div>
+          <h3 class="blog-title">High-Intent Landing Pages: A Blueprint for 2025</h3>
+          <p>
+            We break down the components of landing pages that consistently convert in competitive industries, with real examples.
+          </p>
+          <a href="#" class="card-footer-link">Read article ➜</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-meta-row">
+            <span class="blog-tag">Content</span>
+            <span>July 13, 2025</span>
+          </div>
+          <h3 class="blog-title">Turning Subject-Matter Experts Into Content Engines</h3>
+          <p>
+            A simple process to capture expertise from founders and teams and ship high-quality content every month.
+          </p>
+          <a href="#" class="card-footer-link">Read article ➜</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER CTA -->
+  <section>
+    <div class="container contact-layout">
+      <div>
+        <div class="section-kicker">Newsletter</div>
+        <h2 class="section-title">Get PrimeLogic Strategies in Your Inbox</h2>
+        <p class="section-subtitle">
+          Short, tactical emails on growth, web, and AI—sent a few times per month. No spam, no fluff, and easy to unsubscribe anytime.
+        </p>
+        <ul class="contact-list">
+          <li><span>✓</span> Battle-tested frameworks and templates.</li>
+          <li><span>✓</span> Breakdowns of successful campaigns.</li>
+          <li><span>✓</span> Early access to new resources and tools.</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <div class="form-field">
+          <label for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" placeholder="you@company.com" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:1rem;width:100%;justify-content:center;">
+          Subscribe to Insights
+        </button>
+        <div class="form-small">
+          We respect your inbox. You’ll receive only high-value content and can unsubscribe in one click.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-layout">
+        <div>
+          <div class="footer-logo">
+            <div class="logo-mark">∞</div><span>PrimeLogic</span>
+          </div>
+          <p class="footer-sub">
+            PrimeLogic helps brands navigate the digital landscape with performance marketing, world-class design, and intelligent AI systems.
+          </p>
+          <div class="social-row">
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">ig</a>
+            <a href="#" class="social-icon">x</a>
+            <a href="#" class="social-icon">yt</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-column-title">Information</div>
+          <ul class="footer-list">
+            <li><a href="index.html">About us</a></li>
+            <li><a href="case-studies.html">Case studies</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-column-title">Services</div>
+          <ul class="footer-list">
+            <li><a href="services.html">Web development</a></li>
+            <li><a href="services.html">Digital marketing</a></li>
+            <li><a href="ai-suite.html">AI & automation</a></li>
+            <li><a href="services.html">UI/UX design</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-column-title">Contact</div>
+          <ul class="footer-list">
+            <li><a href="tel:+971508618440">+97X XXX XXX XXX</a></li>
+            <li><a href="mailto:hello@primelogic.agency">hello@primelogic.agency</a></li>
+            <li>Dubai · Lahore · Remote worldwide</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> PrimeLogic. All rights reserved.</span>
+        <span>
+          <a href="#" class="link-underline">Privacy policy</a> ·
+          <a href="#" class="link-underline">Terms &amp; conditions</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

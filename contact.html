@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact PrimeLogic – Request a Proposal or Strategy Call</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">∞</div>
+        <span>PrimeLogic</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="ai-suite.html">AI Suite</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <span class="nav-tagline">Performance · Design · AI</span>
+        <a href="contact.html" class="btn btn-primary">
+          Get a Proposal <span class="btn-icon">➜</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-layout">
+      <div>
+        <div class="section-kicker">Contact PrimeLogic</div>
+        <h1 class="section-title">Tell Us About Your Project & Goals</h1>
+        <p class="section-subtitle">
+          Share a bit of context about your business, timeline and what you’d like to improve. We’ll review everything and respond with next steps and a proposed plan.
+        </p>
+
+        <div class="contact-highlight">
+          Most new engagements begin with a <strong>30-minute strategy call</strong>.
+          We’ll look at your current numbers, identify quick wins and sketch out an approach.
+        </div>
+
+        <ul class="contact-list">
+          <li><span>✓</span> No pressure to sign—use the plan internally if you like.</li>
+          <li><span>✓</span> We only recommend work that we believe will move the needle.</li>
+          <li><span>✓</span> You’ll always know exactly what’s included and what it costs.</li>
+        </ul>
+
+        <p class="section-subtitle">
+          Prefer email? Reach us at
+          <a href="mailto:hello@primelogic.agency" class="link-underline">hello@primelogic.agency</a> or
+          WhatsApp us at <a href="tel:+971508618440" class="link-underline">+97X XXX XXX XXX</a>.
+        </p>
+      </div>
+
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="company">Company / Brand</label>
+            <input id="company" name="company" type="text" placeholder="Your company name" />
+          </div>
+          <div class="form-field">
+            <label for="budget">Approximate monthly budget</label>
+            <select id="budget" name="budget">
+              <option value="">Select budget</option>
+              <option value="under-1000">Under $1,000</option>
+              <option value="1000-3000">$1,000 – $3,000</option>
+              <option value="3000-8000">$3,000 – $8,000</option>
+              <option value="8000-plus">$8,000+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="services-select">Services you’re interested in</label>
+            <select id="services-select" name="services">
+              <option value="">Choose an option</option>
+              <option value="web">Web design & development</option>
+              <option value="marketing">Digital marketing & growth</option>
+              <option value="ai">AI & automation</option>
+              <option value="all">Full 360° package</option>
+              <option value="other">Other / not sure yet</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="timeline">Ideal timeline</label>
+            <select id="timeline" name="timeline">
+              <option value="">Select timeline</option>
+              <option value="asap">ASAP (this month)</option>
+              <option value="1-3">1 – 3 months</option>
+              <option value="3-6">3 – 6 months</option>
+              <option value="6-plus">6+ months / exploring</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" placeholder="Current situation, goals, and any links we should review..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top:1rem;width:100%;justify-content:center;">
+          Submit &amp; Request Proposal
+        </button>
+        <div class="form-small">
+          By submitting this form, you agree to our terms. We’ll get back to you within 24–48 business hours.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Optional small map/info block -->
+  <section>
+    <div class="container">
+      <div class="card">
+        <div class="card-title">Where we work</div>
+        <p class="card-body">
+          PrimeLogic operates remotely with core teams in Dubai and Lahore, and clients across MENA, Europe and beyond.
+          Most projects are managed fully online using your preferred tools (Zoom, Google Meet, Slack, WhatsApp).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-layout">
+        <div>
+          <div class="footer-logo">
+            <div class="logo-mark">∞</div><span>PrimeLogic</span>
+          </div>
+          <p class="footer-sub">
+            PrimeLogic helps brands navigate the digital landscape with performance marketing, world-class design, and intelligent AI systems.
+          </p>
+          <div class="social-row">
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">ig</a>
+            <a href="#" class="social-icon">x</a>
+            <a href="#" class="social-icon">yt</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-column-title">Information</div>
+          <ul class="footer-list">
+            <li><a href="index.html">About us</a></li>
+            <li><a href="case-studies.html">Case studies</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-column-title">Services</div>
+          <ul class="footer-list">
+            <li><a href="services.html">Web development</a></li>
+            <li><a href="services.html">Digital marketing</a></li>
+            <li><a href="ai-suite.html">AI & automation</a></li>
+            <li><a href="services.html">UI/UX design</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-column-title">Contact</div>
+          <ul class="footer-list">
+            <li><a href="tel:+971508618440">+97X XXX XXX XXX</a></li>
+            <li><a href="mailto:hello@primelogic.agency">hello@primelogic.agency</a></li>
+            <li>Dubai · Lahore · Remote worldwide</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> PrimeLogic. All rights reserved.</span>
+        <span>
+          <a href="#" class="link-underline">Privacy policy</a> ·
+          <a href="#" class="link-underline">Terms &amp; conditions</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
